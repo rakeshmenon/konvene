@@ -36,17 +36,17 @@
   "dependencies": {
     "@fontsource-variable/bricolage-grotesque": "5.3.0",
     "@fontsource-variable/instrument-sans": "^5.3.0",
-    "@mediapipe/tasks-vision": "1.2.0",
-    "@sapphi-red/web-noise-suppressor": "0.4.1",
-    "mediabunny": "1.62.0",
-    "trystero": "^0.26.0"
+    "@mediapipe/tasks-vision": "1.2.3",
+    "@sapphi-red/web-noise-suppressor": "0.4.2",
+    "mediabunny": "1.66.5",
+    "trystero": "^0.27.0"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "esbuild": "^0.28.2",
-    "eslint": "10.14.0",
-    "globals": "17.13.0",
-    "playwright": "1.64.1"
+    "eslint": "10.16.0",
+    "globals": "17.14.0",
+    "playwright": "1.65.1"
   },
   "overrides": {
     "minimatch": "^11.0.1"
